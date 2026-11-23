@@ -6,11 +6,16 @@ import { Step2PersonTable } from './components/step2-person-table/step2-person-t
 
 import { Step3PersonTable } from './components/step3-person-table/step3-person-table';
 import { Person } from './shared/interfaces/person';
+import { Step4ForDirective } from './components/step4-for-directive/step4-for-directive';
+import { Step5EventBind } from './components/step5-event-bind/step5-event-bind';
 
 @Component({
   imports: [
     Step2PersonTable,
-    Step3PersonTable
+    Step3PersonTable,
+    Step4ForDirective,
+    Step5EventBind,
+    RouterOutlet
   ],
   selector: 'app-root',
   styleUrl: './app.css',
