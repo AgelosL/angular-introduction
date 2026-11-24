@@ -8,6 +8,8 @@ import { Step3PersonTable } from './components/step3-person-table/step3-person-t
 import { Person } from './shared/interfaces/person';
 import { Step4ForDirective } from './components/step4-for-directive/step4-for-directive';
 import { Step5EventBind } from './components/step5-event-bind/step5-event-bind';
+import { Navbar } from './components/navbar/navbar';
+import { Step7ListGroupMenu } from './components/step7-list-group-menu/step7-list-group-menu';
 
 @Component({
   imports: [
@@ -15,7 +17,9 @@ import { Step5EventBind } from './components/step5-event-bind/step5-event-bind';
     Step3PersonTable,
     Step4ForDirective,
     Step5EventBind,
-    RouterOutlet
+    RouterOutlet,
+    Navbar,
+    Step7ListGroupMenu
   ],
   selector: 'app-root',
   styleUrl: './app.css',
@@ -25,6 +29,7 @@ export class App {
   protected readonly title = signal('angular-introduction');
   // Step 1 One way Binding
   name = 'Markos'
+  doNotShowRest: boolean = true;
 
   user = {
     firstname: "Bob",
