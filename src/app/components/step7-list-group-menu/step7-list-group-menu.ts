@@ -13,6 +13,8 @@ export class Step7ListGroupMenu {
     { text: "Step 3 Component Input", RouterLink: "component-input-example" },
     { text: "Step 4 @For Directive", RouterLink: "for-directive-example" },
     { text: "Step 5 Event Bind", RouterLink: "event-bind-example" },
-    { text: "Step 8 Simple Data Table", RouterLink: "simple-data-table-example" }
+    { text: "Step 8 Simple Data Table", RouterLink: "simple-data-table-example" },
+    { text: "Step 9 Component Output", RouterLink: "component-output-example" },
+    { text: "Step 10 Template Driven Forms", RouterLink: "template-driven-forms" }
   ]
 }
