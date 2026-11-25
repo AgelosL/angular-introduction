@@ -30,5 +30,9 @@
   <button mat-flat-button color="primary" [disabled]="eform.invalid" (click)="onSubmit(eform.value)">
     Submit
   </button>
+  <div class="d-flex flex-column gap-4">
+    <app-step3-person-table [person]="currentPerson"></app-step3-person-table>
+    <app-step8-simple-data-table [data]="persons"></app-step8-simple-data-table>
+  </div>
 
 </div>

@@ -15,6 +15,7 @@ export class Step7ListGroupMenu {
     { text: "Step 5 Event Bind", RouterLink: "event-bind-example" },
     { text: "Step 8 Simple Data Table", RouterLink: "simple-data-table-example" },
     { text: "Step 9 Component Output", RouterLink: "component-output-example" },
-    { text: "Step 10 Template Driven Forms", RouterLink: "template-driven-forms" }
+    { text: "Step 10 Template Driven Forms", RouterLink: "template-driven-forms" },
+    { text: "Step 11 Reactive Forms", RouterLink: "reactive-forms" }
   ]
 }

@@ -1,0 +1,29 @@
+<div class="d-flex flex-column">
+  <h5>New Person Form</h5>
+  <form [formGroup]="myform" class="d-flex flex-column">
+
+    <mat-form-field>
+      <mat-label>First Name</mat-label>
+      <input matInput required type="text" formControlName="firstname">
+      <mat-error>First Name is required</mat-error>
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label>Last Name</mat-label>
+      <input matInput required type="text" formControlName="lastname">
+      <mat-error>Last Name is required</mat-error>
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label>Email</mat-label>
+      <input matInput required type="text" formControlName="email"
+        pattern="[a-zA-Z0-9\.\-]+@[a-zA-Z0-9\.\-]+\.[a-zA-Z]{2,}">
+      <mat-error>Email is a required field or Email is invalid</mat-error>
+    </mat-form-field>
+  </form>
+
+  <button mat-flat-button color="primary" [disabled]="myform.invalid" (click)="onSubmit()">
+    Submit
+  </button>
+
+</div>
