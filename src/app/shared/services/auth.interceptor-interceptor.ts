@@ -12,7 +12,7 @@ export class AuthInterceptor implements HttpInterceptor {
     }
 
     const authRequest = request.clone({
-      headers: request.headers.set('Authorizaiton', 'Bearer ' + authToken)
+      headers: request.headers.set('Authorization', 'Bearer ' + authToken)
     })
 
     return next.handle(authRequest);
